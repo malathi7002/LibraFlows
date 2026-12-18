@@ -1,0 +1,365 @@
+
+/* =====================================
+   LIBRA FLOWS - AI ASSISTANT
+===================================== */
+
+.assistant-page {
+  min-height: 100vh;
+  background: #f5f1e8;
+  color: #172b35;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* NAVIGATION */
+
+.assistant-navbar {
+  min-height: 76px;
+  padding: 0 6%;
+  background: #172b35;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.assistant-brand {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: bold;
+  color: #d5b77e;
+}
+
+.assistant-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.assistant-nav-links a,
+.assistant-logout {
+  color: #e6e5df;
+  font-size: 13px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.assistant-nav-links a:hover,
+.assistant-nav-links a.active,
+.assistant-logout:hover {
+  color: #d5b77e;
+}
+
+/* MAIN */
+
+.assistant-container {
+  width: 88%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 45px 0 65px;
+}
+
+.assistant-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.assistant-eyebrow {
+  color: #a88750;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.assistant-heading h1 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.assistant-heading > p:last-child {
+  color: #687578;
+  font-size: 14px;
+}
+
+/* CHAT CARD */
+
+.assistant-chat-card {
+  background: #fffefa;
+  border: 1px solid #e9e1d4;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(23, 43, 53, 0.06);
+}
+
+/* CHAT HEADER */
+
+.assistant-chat-header {
+  background: #172b35;
+  padding: 20px 25px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #fffefa;
+}
+
+.assistant-avatar,
+.message-avatar {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  background: #d5b77e;
+  color: #172b35;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.assistant-bot-info h2 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.assistant-bot-info span {
+  font-size: 11px;
+  color: #c6cfca;
+}
+
+.assistant-online-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #8fbd91;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+.assistant-header-tag {
+  margin-left: auto;
+  color: #d5b77e;
+  border: 1px solid #66777a;
+  border-radius: 20px;
+  padding: 7px 12px;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+/* MESSAGES */
+
+.assistant-messages {
+  min-height: 290px;
+  max-height: 430px;
+  overflow-y: auto;
+  padding: 27px;
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.assistant-date-label {
+  text-align: center;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #a0a5a0;
+  margin-bottom: 4px;
+}
+
+.assistant-message-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  max-width: 85%;
+}
+
+.assistant-message-row.user {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.assistant-message-row.bot {
+  align-self: flex-start;
+}
+
+.message-avatar {
+  width: 32px;
+  height: 32px;
+  font-size: 10px;
+}
+
+.assistant-message {
+  background: #f1ede4;
+  border-radius: 12px 12px 12px 3px;
+  padding: 13px 16px;
+  color: #354951;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.assistant-message-row.user .assistant-message {
+  background: #172b35;
+  color: #fffefa;
+  border-radius: 12px 12px 3px 12px;
+}
+
+/* SUGGESTIONS */
+
+.assistant-suggestions {
+  border-top: 1px solid #eee8dd;
+  padding: 20px 27px;
+}
+
+.assistant-suggestions > p {
+  font-size: 12px;
+  font-weight: 700;
+  color: #687578;
+  margin-bottom: 13px;
+}
+
+.suggestion-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.suggestion-list button {
+  border: 1px solid #ded5c5;
+  border-radius: 20px;
+  padding: 9px 14px;
+  background: #fffefa;
+  color: #52636a;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.suggestion-list button:hover {
+  background: #f1e9d9;
+  border-color: #c8aa70;
+  color: #172b35;
+}
+
+/* INPUT */
+
+.assistant-input-area {
+  margin: 0 27px;
+  padding: 12px;
+  background: #f8f5ee;
+  border: 1px solid #e7dfd1;
+  border-radius: 9px;
+  display: flex;
+  gap: 12px;
+}
+
+.assistant-input-area input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #172b35;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.assistant-input-area input::placeholder {
+  color: #9a9e98;
+}
+
+.assistant-input-area button {
+  border: none;
+  border-radius: 7px;
+  padding: 11px 19px;
+  background: #172b35;
+  color: #fffefa;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.assistant-input-area button:hover:not(:disabled) {
+  background: #294653;
+}
+
+.assistant-input-area button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.assistant-input-area button span {
+  margin-left: 6px;
+}
+
+.assistant-disclaimer {
+  text-align: center;
+  color: #929a98;
+  font-size: 10px;
+  padding: 15px 10px 19px;
+}
+
+/* FOOTER */
+
+.assistant-footer {
+  background: #172b35;
+  color: #c8cfcc;
+  text-align: center;
+  padding: 22px;
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .assistant-navbar {
+    flex-wrap: wrap;
+    padding: 18px 5%;
+  }
+
+  .assistant-nav-links {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    padding-top: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .assistant-container {
+    width: 93%;
+    padding-top: 30px;
+  }
+
+  .assistant-heading h1 {
+    font-size: 29px;
+  }
+
+  .assistant-chat-header {
+    padding: 16px;
+  }
+
+  .assistant-header-tag {
+    display: none;
+  }
+
+  .assistant-messages {
+    padding: 18px 13px;
+  }
+
+  .assistant-message-row {
+    max-width: 95%;
+  }
+
+  .assistant-suggestions {
+    padding: 17px;
+  }
+
+  .assistant-input-area {
+    margin: 0 13px;
+  }
+}

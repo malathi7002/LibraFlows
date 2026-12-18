@@ -1,0 +1,35 @@
+
+.register-card {
+  max-width: 500px;
+}
+
+.register-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-card input,
+.register-card select {
+  width: 100%;
+  padding: 13px 14px;
+  margin-bottom: 15px;
+  border: 1px solid #dedbd2;
+  border-radius: 8px;
+  background: #fffefa;
+  color: #252b35;
+  font-size: 14px;
+  outline: none;
+}
+
+.register-card input:focus,
+.register-card select:focus {
+  border-color: #a88750;
+  box-shadow: 0 0 0 3px rgba(168, 135, 80, 0.12);
+}
+
+.register-card label {
+  margin-bottom: 7px;
+  color: #343b45;
+  font-size: 14px;
+  font-weight: 600;
+}

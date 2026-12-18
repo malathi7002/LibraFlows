@@ -1,0 +1,616 @@
+
+/* =====================================
+   LIBRA FLOWS - ISSUE & RETURN
+===================================== */
+
+.issues-page {
+  min-height: 100vh;
+  background: #f5f1e8;
+  color: #172b35;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* NAVIGATION */
+
+.issues-navbar {
+  min-height: 76px;
+  padding: 0 6%;
+  background: #172b35;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  color: #fffefa;
+}
+
+.issues-brand {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: bold;
+  color: #d5b77e;
+  white-space: nowrap;
+}
+
+.issues-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.issues-nav-links a,
+.issues-account a {
+  text-decoration: none;
+  color: #e6e5df;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.issues-nav-links a:hover,
+.issues-nav-links a.active,
+.issues-account a:hover {
+  color: #d5b77e;
+}
+
+.issues-account {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* MAIN CONTAINER */
+
+.issues-container {
+  width: 88%;
+  max-width: 1450px;
+  margin: auto;
+  padding: 42px 0 65px;
+}
+
+/* PAGE HEADING */
+
+.issues-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 32px;
+}
+
+.issues-eyebrow {
+  color: #a88750;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.issues-heading h1 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  margin-bottom: 9px;
+}
+
+.issues-heading p:not(.issues-eyebrow) {
+  color: #687578;
+  font-size: 14px;
+}
+
+.issues-date {
+  background: #fffefa;
+  border: 1px solid #e5ddce;
+  border-radius: 10px;
+  padding: 17px 23px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.issues-date span {
+  color: #687578;
+  font-size: 12px;
+}
+
+.issues-date strong {
+  font-size: 14px;
+}
+
+/* SUMMARY CARDS */
+
+.issues-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.issue-stat-card {
+  background: #fffefa;
+  border: 1px solid #e9e1d4;
+  border-radius: 12px;
+  padding: 23px;
+  box-shadow: 0 4px 15px rgba(23, 43, 53, 0.035);
+}
+
+.issue-stat-card span {
+  color: #687578;
+  font-size: 13px;
+}
+
+.issue-stat-card h2 {
+  font-size: 31px;
+  margin: 13px 0 5px;
+  color: #172b35;
+}
+
+.issue-stat-card h2.overdue-number {
+  color: #b75b4d;
+}
+
+.issue-stat-card p {
+  color: #929a98;
+  font-size: 12px;
+}
+
+/* SECTION HEADINGS */
+
+.issue-section-heading h2,
+.issued-list-heading h2,
+.available-copies-section h2 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.issue-section-heading p:not(.issues-eyebrow),
+.issued-list-heading p:not(.issues-eyebrow),
+.available-copies-section > div:first-child p:not(.issues-eyebrow) {
+  color: #687578;
+  font-size: 13px;
+}
+
+/* ISSUE FORM */
+
+.issue-form-section,
+.issued-list-section,
+.available-copies-section {
+  background: #fffefa;
+  border: 1px solid #e9e1d4;
+  border-radius: 13px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(23, 43, 53, 0.035);
+}
+
+.issue-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 27px;
+}
+
+.issue-field {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  gap: 9px;
+}
+
+.issue-field label {
+  font-size: 13px;
+  font-weight: 650;
+  color: #293e46;
+}
+
+.issue-field input,
+.issue-field select,
+.issued-toolbar input,
+.issued-toolbar select {
+  width: 100%;
+  height: 46px;
+  border: 1px solid #ded8cc;
+  border-radius: 7px;
+  padding: 0 13px;
+  outline: none;
+  background: #fffefa;
+  color: #172b35;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.issue-field input:focus,
+.issue-field select:focus,
+.issued-toolbar input:focus,
+.issued-toolbar select:focus {
+  border-color: #a88750;
+  box-shadow: 0 0 0 3px rgba(213, 183, 126, 0.15);
+}
+
+.student-suggestions {
+  position: absolute;
+  top: 76px;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  background: #fffefa;
+  border: 1px solid #ded8cc;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(23, 43, 53, 0.12);
+  max-height: 190px;
+  overflow-y: auto;
+}
+
+.student-suggestions button {
+  width: 100%;
+  border: none;
+  background: transparent;
+  padding: 12px 14px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  cursor: pointer;
+  color: #172b35;
+  text-align: left;
+  font-family: inherit;
+}
+
+.student-suggestions button:hover {
+  background: #f5f1e8;
+}
+
+.student-suggestions button strong {
+  font-size: 13px;
+}
+
+.student-suggestions button span,
+.student-suggestions p {
+  color: #687578;
+  font-size: 12px;
+}
+
+.student-suggestions p {
+  padding: 13px;
+}
+
+.field-success {
+  color: #47765a;
+  font-size: 11px;
+}
+
+.issue-form-bottom {
+  grid-column: 1 / -1;
+  border-top: 1px solid #eee8dd;
+  padding-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.issue-form-bottom p {
+  color: #687578;
+  font-size: 12px;
+}
+
+.issue-submit-btn {
+  border: none;
+  border-radius: 7px;
+  padding: 13px 24px;
+  background: #172b35;
+  color: #fffefa;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.issue-submit-btn:hover {
+  background: #294653;
+}
+
+/* ISSUED BOOK TABLE */
+
+.issued-list-heading {
+  margin-bottom: 23px;
+}
+
+.issued-toolbar {
+  display: grid;
+  grid-template-columns: 1fr 190px;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.issued-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.issued-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 780px;
+}
+
+.issued-table th {
+  background: #f2ede3;
+  color: #52636a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 15px 13px;
+  white-space: nowrap;
+}
+
+.issued-table td {
+  border-bottom: 1px solid #eee9df;
+  padding: 17px 13px;
+  color: #52636a;
+  font-size: 12px;
+}
+
+.issued-table td strong {
+  display: block;
+  color: #172b35;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.issued-table td small {
+  color: #89918f;
+  font-size: 11px;
+}
+
+.issue-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.issue-status.active {
+  color: #47765a;
+  background: #e7f0e8;
+}
+
+.issue-status.overdue {
+  color: #a84d43;
+  background: #f8e8e4;
+}
+
+.return-book-btn {
+  border: 1px solid #d5b77e;
+  background: #fffefa;
+  color: #8a6b38;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 650;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.return-book-btn:hover {
+  background: #f5f1e8;
+}
+
+.empty-issues {
+  text-align: center;
+  padding: 35px !important;
+  color: #89918f !important;
+}
+
+/* AVAILABLE COPIES */
+
+.available-copies-section > div:first-child {
+  margin-bottom: 22px;
+}
+
+.available-books-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+}
+
+.available-book-card {
+  background: #f8f5ee;
+  border: 1px solid #eee7da;
+  border-radius: 9px;
+  padding: 17px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.available-book-card h3 {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.available-book-card p {
+  color: #687578;
+  font-size: 11px;
+}
+
+.available-book-card > strong {
+  color: #47765a;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.available-book-card > strong.no-copies {
+  color: #b75b4d;
+}
+
+/* FOOTER */
+
+.issues-footer {
+  background: #172b35;
+  color: #c8cfcc;
+  padding: 22px;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+  .issues-navbar {
+    flex-wrap: wrap;
+    padding: 18px 5%;
+  }
+
+  .issues-nav-links {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    padding-top: 10px;
+  }
+
+  .issues-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .issues-container {
+    width: 92%;
+    padding-top: 28px;
+  }
+
+  .issues-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .issues-heading h1 {
+    font-size: 29px;
+  }
+
+  .issues-stats,
+  .issue-form,
+  .available-books-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .issue-form-section,
+  .issued-list-section,
+  .available-copies-section {
+    padding: 20px 15px;
+  }
+
+  .issued-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .issue-form-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .issue-submit-btn {
+    width: 100%;
+  }
+
+  .issues-account {
+    margin-left: auto;
+  }
+}
+
+/* =====================================
+   MANAGE ISSUES - FONT CORRECTION
+===================================== */
+
+.issues-page,
+.issues-page input,
+.issues-page select,
+.issues-page button {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.issues-page h1,
+.issues-page h2,
+.issues-page h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #172b35;
+}
+
+.issues-heading h1 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.issue-section-heading h2,
+.issued-list-heading h2,
+.available-copies-section h2 {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.issue-stat-card span {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.issue-stat-card h2 {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.issue-stat-card p {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.issue-field label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.issue-field input,
+.issue-field select,
+.issued-toolbar input,
+.issued-toolbar select {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.issued-table th {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.issued-table td {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.issued-table td strong {
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.available-book-card h3 {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.available-book-card p {
+  font-size: 12px;
+}
+
+.issues-nav-links a,
+.issues-account,
+.issue-submit-btn,
+.return-book-btn {
+  font-size: 13px;
+}

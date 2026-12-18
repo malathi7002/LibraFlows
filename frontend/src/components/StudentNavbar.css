@@ -1,0 +1,90 @@
+
+.common-student-navbar {
+  width: 100%;
+  min-height: 82px;
+  padding: 18px 5%;
+  background: #fffefa;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #eae3d5;
+  font-family: "Segoe UI", Arial, sans-serif;
+  position: relative;
+  z-index: 10;
+}
+
+.common-student-brand {
+  color: #172b35;
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.common-student-brand span {
+  color: #a88750;
+}
+
+.common-student-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 23px;
+  flex-wrap: wrap;
+}
+
+.common-student-links a {
+  color: #687578;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: 0.2s;
+}
+
+.common-student-links a:hover,
+.common-student-links a.active {
+  color: #a88750;
+}
+
+.common-student-logout {
+  color: #172b35;
+  border: 1px solid #d5b77e;
+  padding: 10px 19px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.common-student-logout:hover {
+  background: #172b35;
+  color: #fffefa;
+}
+
+@media (max-width: 950px) {
+  .common-student-navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .common-student-links {
+    order: 3;
+    width: 100%;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 550px) {
+  .common-student-links {
+    gap: 12px;
+  }
+
+  .common-student-links a {
+    font-size: 12px;
+  }
+}

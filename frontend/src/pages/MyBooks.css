@@ -1,0 +1,694 @@
+
+/* =====================================
+   LIBRAFLOWS - MY BOOKS
+===================================== */
+
+.mybooks-page {
+  min-height: 100vh;
+  background: #f5f1e8;
+  color: #172b35;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* NAVIGATION */
+
+.mybooks-navbar {
+  min-height: 85px;
+  background: #172b35;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.mybooks-logo {
+  color: #fffaf0;
+  font-size: 27px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.mybooks-logo span,
+.mybooks-footer h3 span {
+  color: #d5b77e;
+}
+
+.mybooks-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.mybooks-nav-links a {
+  color: #e4e0d6;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.mybooks-nav-links a:hover,
+.mybooks-nav-links a.active {
+  color: #d5b77e;
+}
+
+.mybooks-back {
+  color: #fffaf0;
+  text-decoration: none;
+  border: 1px solid #8e9b99;
+  border-radius: 6px;
+  padding: 10px 15px;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.mybooks-back:hover {
+  background: #29434b;
+}
+
+/* MAIN CONTENT */
+
+.mybooks-content {
+  max-width: 1400px;
+  margin: auto;
+  padding: 45px 8% 75px;
+}
+
+/* WELCOME BANNER */
+
+.mybooks-welcome {
+  min-height: 245px;
+  background: #172b35;
+  border-radius: 13px;
+  padding: 38px 45px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.mybooks-welcome-text {
+  max-width: 650px;
+  position: relative;
+  z-index: 1;
+}
+
+.mybooks-eyebrow {
+  color: #d5b77e;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 2.5px;
+  margin-bottom: 15px;
+}
+
+.mybooks-welcome h1 {
+  color: #fffaf0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 4vw, 43px);
+  margin-bottom: 13px;
+}
+
+.mybooks-welcome-text > p:not(.mybooks-eyebrow) {
+  color: #c3ceca;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 540px;
+  margin-bottom: 23px;
+}
+
+.mybooks-browse-btn {
+  display: inline-block;
+  background: #d5b77e;
+  color: #172b35;
+  text-decoration: none;
+  padding: 12px 19px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 750;
+  transition: 0.3s;
+}
+
+.mybooks-browse-btn:hover {
+  background: #e8ce9d;
+}
+
+.mybooks-welcome-icon {
+  width: 210px;
+  height: 210px;
+  flex-shrink: 0;
+  border: 1px solid rgba(213, 183, 126, 0.4);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-right: 35px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.mybooks-welcome-icon span {
+  color: #d5b77e;
+  font-size: 85px;
+  line-height: 1;
+}
+
+.mybooks-welcome-icon p {
+  color: #d5b77e;
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-top: 13px;
+}
+
+/* SUMMARY CARDS */
+
+.mybooks-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 42px;
+}
+
+.mybooks-stat-card {
+  background: #fffefa;
+  border: 1px solid #e8dfcf;
+  border-radius: 10px;
+  padding: 22px;
+  transition: 0.3s;
+}
+
+.mybooks-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 22px rgba(23, 43, 53, 0.07);
+}
+
+.mybooks-stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 17px;
+}
+
+.mybooks-stat-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0e8d8;
+  color: #a88750;
+  font-size: 22px;
+}
+
+.mybooks-stat-label {
+  color: #89918f;
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 1px;
+}
+
+.mybooks-stat-card h2 {
+  color: #172b35;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.mybooks-stat-card > p {
+  color: #89918f;
+  font-size: 11px;
+}
+
+/* SECTION HEADINGS */
+
+.mybooks-list-section,
+.mybooks-activity-section {
+  background: #fffefa;
+  border: 1px solid #e8dfcf;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.mybooks-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 27px;
+}
+
+.mybooks-section-eyebrow {
+  color: #a88750;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.mybooks-section-heading h2 {
+  color: #172b35;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  margin-bottom: 7px;
+}
+
+.mybooks-section-heading > div > p:last-child {
+  color: #89918f;
+  font-size: 12px;
+}
+
+.mybooks-view-all {
+  color: #a88750;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.mybooks-view-all:hover {
+  color: #172b35;
+}
+
+/* BORROWED BOOK CARDS */
+
+.mybooks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mybooks-card {
+  display: grid;
+  grid-template-columns: 155px minmax(0, 1fr);
+  gap: 25px;
+  padding: 22px;
+  border: 1px solid #e8dfcf;
+  border-radius: 10px;
+  background: #fffefa;
+  transition: 0.3s;
+}
+
+.mybooks-card:hover {
+  border-color: #c6a76d;
+  box-shadow: 0 8px 22px rgba(23, 43, 53, 0.06);
+}
+
+.mybooks-cover {
+  min-height: 210px;
+  background: #eae3d5;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+}
+
+.mybooks-cover img {
+  width: 125px;
+  height: 180px;
+  object-fit: contain;
+  box-shadow: 0 6px 15px rgba(23, 43, 53, 0.16);
+}
+
+.mybooks-details {
+  min-width: 0;
+}
+
+.mybooks-book-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.mybooks-category {
+  color: #a88750;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.mybooks-status {
+  background: #e3eee3;
+  color: #376b47;
+  border-radius: 20px;
+  padding: 7px 12px;
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.mybooks-status.due-soon {
+  background: #f2e6d9;
+  color: #986a3c;
+}
+
+.mybooks-details h3 {
+  color: #172b35;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+
+.mybooks-author {
+  color: #89918f;
+  font-size: 12px;
+  margin-bottom: 23px;
+}
+
+/* ISSUE AND DUE DATES */
+
+.mybooks-dates {
+  display: flex;
+  gap: 45px;
+  margin-bottom: 20px;
+}
+
+.mybooks-dates div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mybooks-dates span {
+  color: #89918f;
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 1px;
+}
+
+.mybooks-dates strong {
+  color: #172b35;
+  font-size: 12px;
+}
+
+/* PROGRESS BAR */
+
+.mybooks-progress-area {
+  margin-bottom: 19px;
+}
+
+.mybooks-progress-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.mybooks-progress-label span {
+  color: #89918f;
+  font-size: 10px;
+}
+
+.mybooks-progress-track {
+  width: 100%;
+  height: 6px;
+  background: #eee9df;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.mybooks-progress-fill {
+  height: 100%;
+  background: #8aab8c;
+  border-radius: 20px;
+  transition: width 0.3s;
+}
+
+.mybooks-progress-fill.progress-warning {
+  background: #c69a5b;
+}
+
+/* ACTION BUTTONS */
+
+.mybooks-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.mybooks-renew-btn,
+.mybooks-return-btn {
+  padding: 10px 17px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mybooks-renew-btn {
+  background: #172b35;
+  border: 1px solid #172b35;
+  color: #fffaf0;
+}
+
+.mybooks-renew-btn:hover {
+  background: #34515a;
+}
+
+.mybooks-return-btn {
+  background: transparent;
+  border: 1px solid #c6a76d;
+  color: #8c6d3d;
+}
+
+.mybooks-return-btn:hover {
+  background: #f2eadb;
+}
+
+/* EMPTY STATE */
+
+.mybooks-empty {
+  text-align: center;
+  padding: 55px 20px;
+  background: #faf7f0;
+  border: 1px dashed #d8c8a8;
+  border-radius: 9px;
+}
+
+.mybooks-empty > span {
+  color: #a88750;
+  font-size: 40px;
+}
+
+.mybooks-empty h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  margin: 12px 0 8px;
+}
+
+.mybooks-empty p {
+  color: #89918f;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.mybooks-empty a {
+  display: inline-block;
+  background: #172b35;
+  color: #fffaf0;
+  padding: 11px 18px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+/* RECENT ACTIVITY */
+
+.mybooks-activity-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.mybooks-activity-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 0;
+  border-bottom: 1px solid #eee9df;
+}
+
+.mybooks-activity-item:last-child {
+  border-bottom: none;
+}
+
+.mybooks-activity-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #e9eee4;
+  color: #567a5a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+}
+
+.mybooks-activity-item p {
+  color: #172b35;
+  font-size: 12px;
+  font-weight: 650;
+  margin-bottom: 5px;
+}
+
+.mybooks-activity-item div span {
+  color: #89918f;
+  font-size: 10px;
+}
+
+/* FOOTER */
+
+.mybooks-footer {
+  background: #172b35;
+  color: #bdc6c3;
+  padding: 30px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.mybooks-footer h3 {
+  color: #fffaf0;
+  font-size: 21px;
+  margin-bottom: 7px;
+}
+
+.mybooks-footer div p {
+  color: #bdc6c3;
+  font-size: 11px;
+}
+
+.mybooks-footer > p {
+  font-size: 11px;
+  text-align: right;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1050px) {
+  .mybooks-navbar {
+    padding: 20px 5%;
+    flex-wrap: wrap;
+  }
+
+  .mybooks-content {
+    padding: 40px 5% 60px;
+  }
+
+  .mybooks-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mybooks-welcome-icon {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 750px) {
+  .mybooks-navbar {
+    justify-content: center;
+  }
+
+  .mybooks-nav-links {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .mybooks-welcome {
+    padding: 30px 25px;
+  }
+
+  .mybooks-welcome-icon {
+    display: none;
+  }
+
+  .mybooks-card {
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 17px;
+    padding: 15px;
+  }
+
+  .mybooks-cover {
+    min-height: 165px;
+  }
+
+  .mybooks-cover img {
+    width: 85px;
+    height: 135px;
+  }
+
+  .mybooks-details h3 {
+    font-size: 18px;
+  }
+
+  .mybooks-dates {
+    gap: 20px;
+  }
+
+  .mybooks-footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .mybooks-footer > p {
+    text-align: center;
+  }
+}
+
+@media (max-width: 520px) {
+  .mybooks-content {
+    padding: 30px 16px 45px;
+  }
+
+  .mybooks-welcome {
+    padding: 27px 20px;
+  }
+
+  .mybooks-welcome h1 {
+    font-size: 30px;
+  }
+
+  .mybooks-stats {
+    gap: 12px;
+  }
+
+  .mybooks-stat-card {
+    padding: 16px;
+  }
+
+  .mybooks-list-section,
+  .mybooks-activity-section {
+    padding: 18px;
+  }
+
+  .mybooks-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .mybooks-card {
+    grid-template-columns: 1fr;
+  }
+
+  .mybooks-cover {
+    min-height: 190px;
+  }
+
+  .mybooks-cover img {
+    width: 110px;
+    height: 160px;
+  }
+
+  .mybooks-dates {
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,112 @@
+
+.common-librarian-navbar {
+  width: 100%;
+  min-height: 82px;
+  padding: 18px 4%;
+  background: #fffefa;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #eae3d5;
+  font-family: "Segoe UI", Arial, sans-serif;
+  position: relative;
+  z-index: 10;
+}
+
+.common-librarian-brand {
+  color: #172b35;
+  font-family: Georgia, serif;
+  font-size: 26px;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.common-librarian-brand span {
+  color: #a88750;
+}
+
+.common-librarian-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.common-librarian-links a {
+  color: #687578;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: 0.2s;
+}
+
+.common-librarian-links a:hover,
+.common-librarian-links a.active {
+  color: #a88750;
+}
+
+.common-librarian-account {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #172b35;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.common-librarian-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #eae3d5;
+  color: #172b35;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.common-librarian-logout {
+  color: #172b35;
+  border: 1px solid #d5b77e;
+  padding: 9px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.common-librarian-logout:hover {
+  background: #172b35;
+  color: #fffefa;
+}
+
+@media (max-width: 1100px) {
+  .common-librarian-navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .common-librarian-links {
+    order: 3;
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .common-librarian-links {
+    gap: 13px;
+  }
+
+  .common-librarian-links a {
+    font-size: 12px;
+  }
+
+  .common-librarian-account {
+    gap: 7px;
+  }
+}
